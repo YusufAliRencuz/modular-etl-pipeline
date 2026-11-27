@@ -1,4 +1,4 @@
-# Blog Data Ingestion Pipeline
+# modular-etl-pipeline
 
 A modular, robust data ingestion service designed to extract structured content from web articles and export semi-structured records (JSON) as the initial phase of an end-to-end data pipeline.
 
